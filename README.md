@@ -1,1 +1,1 @@
-🧠 Cognitive Neuroscience Student 🧠
+🧠 Cognitive Neuroscience Student @ FU Berlin 🧠
